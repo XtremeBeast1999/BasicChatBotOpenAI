@@ -1,0 +1,8 @@
+langchain
+langchain_classic
+python-dotenv
+ipykernel
+langchain-community
+langchain-openai
+langchain-core
+streamlit
